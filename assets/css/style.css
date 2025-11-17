@@ -1,0 +1,217 @@
+/*----- General Styling -----*/
+body{
+    margin:0;
+    padding:0;
+    font-family: "Domine", serif;
+    background:#f8f8f8;
+    color:#333;
+}
+
+h1, h2, h3{
+    margin:0;
+}
+
+a{
+    text-decoration: none;
+}
+/*----- Header -----*/
+header{
+    width:100%;
+    padding:15px 40px;
+    background:white;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+.logo{
+    font-size:26px;
+    font-weight:bold;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+nav ul li a{
+    font-size:16px;
+    padding:6px 10px;
+}
+nav ul li a.active, nav ul li a:hover{
+    border-bottom:2px solid #4a90e2;
+    color:#4a90e2;
+}
+/*----- Hero Section -----*/
+.hero{
+    text-align:center;
+    padding:120px 20px;
+    background:linear-gradient(to bottom right, #4a90e2, #79b7ff);
+    color:white;
+}
+.hero h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+.cta-button{
+    background:white;
+    color:#4a90e2;
+    padding:12px 20px;
+    border-radius:6px;
+    font-weight:bold;
+    transition:0.2s;
+}
+.cta-button:hover{
+    background:#f0f0f0;
+}
+/*-----Featured Story Section-----*/
+.featured{
+    width:80%;
+    margin:60px auto;
+}
+.featured h2{
+    font-size:28px;
+    margin-bottom:20px;
+}
+.featured-box{
+    display:flex;
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+.featured-box img{
+    width:250px;
+    height:350px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.featured-box .text{
+    margin-left:20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.featured-box h3{
+    font-size:24px;
+    margin-bottom:10px;
+}
+.featured-box p{
+    font-size:16px;
+    margin-bottom:15px;
+}
+.read-more{
+    background:#4a90e2;
+    color:white;
+    padding:10px 16px;
+    border-radius:6px;
+    width:fit-content;
+}
+.read-more:hover{
+    background:#3a74b3;
+}
+/*-----Stories Section-----*/
+.stories-section{
+    width:80%;
+    margin:40px auto;
+    text-align: left;
+}
+.story-card{
+    display:flex;
+    background: #fff;
+    border-radius:10px;
+    padding: 20px;
+    margin-bottom:30px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+.story-cover{
+    width:180px;
+    height:250px;
+    object-fit:cover;
+    border-radius:8px;
+}
+.story-info{
+    margin-left:20px;
+    flex:1;
+}
+.genres span{
+    display:inline-block;
+    background:#eaeaea;
+    padding:5px 10px;
+    border-radius:20px;
+    margin-right:5px;
+    font-size:14px;
+}
+.rating-container{
+    margin:10px 0;
+}
+.stars span{
+    font-size:25px;
+    cursor:pointer;
+    color:#ccc;
+}
+.stars span.active{
+    color:gold;
+}
+.story-buttons{
+    margin-top:15px;
+}
+.btn{
+    padding:10px 14px;
+    border-radius:6px;
+    border:none;
+    cursor:pointer;
+}
+.read-btn{
+    background:#4a90e2;
+    color:white;
+    text-decoration:none;
+}
+.message-btn{
+    background:#777;
+    color:white;
+    margin-left:10px;
+}
+/*-----Popup-----*/
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.5);
+    justify-content:center;
+    align-items:center;
+}
+.popup-content{
+    background:#fff;
+    padding:20px;
+    width:350px;
+    border-radius:8px;
+    text-align:center;
+}
+#message-input{
+    width:100%;
+    height:120px;
+    margin-bottom:15px;
+}
+.send-btn{
+    background:#4a90e2;
+    color:white;
+    margin-right:10px;
+}
+.close-btn{
+    background:#aaa;
+    color:white;
+}
+/*-----Footer-----*/
+footer{
+    text-align: center;
+    padding:20px;
+    background:#eee;
+    margin-top:40px;
+}
